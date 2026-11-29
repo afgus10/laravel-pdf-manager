@@ -1,5 +1,5 @@
 [dependencies]
-"php/php-64" = "*"
+"php/php-64" = "=8.3.2102"
 
 [fs]
 "/app/" = "."
