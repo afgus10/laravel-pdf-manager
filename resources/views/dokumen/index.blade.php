@@ -188,7 +188,7 @@
 <body>
 
     <div class="page-container">
-        <h2 class="text-center">Aplikasi Pengelolaan Dokumen PDF</h2>
+        <h2 class="text-center">Aplikasi Pengelolaan Dokumen PDF dan Excel</h2>
 
         <p class="text-center">
             Upload, tampilkan, dan download dokumen PDF.
